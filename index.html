@@ -24,22 +24,34 @@
       <a-entity id="pravy-paprsek" paprsek-ruky="ruka: right"></a-entity>
     </a-entity>
 
-    <!-- ===== SCÉNA: sem patří objekty aplikace (ukázku nahraďte) ===== -->
-    <a-sky color="#a9d8ff"></a-sky>
-    <a-plane rotation="-90 0 0" width="20" height="20" color="#7bb661"></a-plane>
+    <!-- ===== SCÉNA: sem patří objekty aplikace ===== -->
+    <a-sky color="#b9e5ff"></a-sky>
+    <a-plane rotation="-90 0 0" width="20" height="20" color="#83bd69"></a-plane>
 
-    <!-- Namiř paprskem z ruky a štípni prsty (na PC klik myší) -->
-    <a-box class="clickable" zmen-barvu position="0 1.5 -2.5" color="#e74c3c"></a-box>
+    <a-entity id="herni-logika" tah-proti-hre></a-entity>
 
-    <!-- Stůl s objekty na dosah ruky -->
-    <a-box position="0 0.4 -0.55" width="1" height="0.8" depth="0.4" color="#8d6e63"></a-box>
-    <!-- Chyť rukou -->
-    <a-sphere grabbable zmen-barvu="udalost: uchopeno" position="-0.2 0.9 -0.5" radius="0.07" color="#3498db"></a-sphere>
-    <!-- Tlačítko: zmáčkni ukazováčkem (na PC klik myší) -->
-    <a-cylinder position="0.2 0.81 -0.5" radius="0.075" height="0.02" color="#444"></a-cylinder>
-    <a-cylinder tlacitko zmen-barvu="udalost: dotyk" position="0.2 0.835 -0.5" radius="0.06" height="0.03" color="#f1c40f"></a-cylinder>
+    <a-box position="0 0.58 -0.5" width="0.58" height="0.035" depth="0.58" color="#cfaa70"></a-box>
+    <a-box position="0 0.602 -0.5" width="0.52" height="0.012" depth="0.52" color="#f0d99b"></a-box>
 
-    <a-text value="Ahoj VR!" position="0 2.4 -2.5" align="center" width="4" color="#222"></a-text>
+    <a-box position="0 0.61 -0.32" width="0.1" height="0.014" depth="0.1" color="#287ac1"></a-box>
+    <a-box position="0.12 0.61 -0.32" width="0.1" height="0.014" depth="0.1" color="#f4d94e"></a-box>
+    <a-box position="0.18 0.61 -0.38" width="0.1" height="0.014" depth="0.1" color="#f4d94e"></a-box>
+    <a-box position="0.18 0.61 -0.46" width="0.1" height="0.014" depth="0.1" color="#f4d94e"></a-box>
+    <a-box position="0.18 0.61 -0.54" width="0.1" height="0.014" depth="0.1" color="#f4d94e"></a-box>
+    <a-box position="0.12 0.61 -0.62" width="0.1" height="0.014" depth="0.1" color="#f4d94e"></a-box>
+    <a-box position="0 0.61 -0.68" width="0.1" height="0.014" depth="0.1" color="#d94b45"></a-box>
+    <a-box position="-0.12 0.61 -0.68" width="0.1" height="0.014" depth="0.1" color="#f4d94e"></a-box>
+    <a-box position="-0.18 0.61 -0.62" width="0.1" height="0.014" depth="0.1" color="#f4d94e"></a-box>
+    <a-box position="-0.18 0.61 -0.54" width="0.1" height="0.014" depth="0.1" color="#f4d94e"></a-box>
+    <a-box position="-0.18 0.61 -0.46" width="0.1" height="0.014" depth="0.1" color="#f4d94e"></a-box>
+    <a-box position="-0.12 0.61 -0.38" width="0.1" height="0.014" depth="0.1" color="#f4d94e"></a-box>
+
+    <a-sphere id="figurku-hrac" grabbable figurku-hry="strana: hrac; index: 0" position="0 0.68 -0.32" radius="0.06" color="#287ac1"></a-sphere>
+    <a-sphere id="figurku-hra" figurku-hry="strana: hra; index: 6" position="0 0.68 -0.68" radius="0.06" color="#d94b45"></a-sphere>
+
+    <a-box id="kostka" tlacitko kostka-hod position="0.4 0.72 -0.38" width="0.15" height="0.15" depth="0.15" color="#fff4d6"></a-box>
+    <a-text skore-hodu value="Ty házíš | Skóre: 0" position="0.28 1.02 -0.38" align="center" width="2.2" color="#25364a"></a-text>
+    <a-text value="ČLOVĚČE, NEZLOB SE" position="0 1.05 -0.9" align="center" width="2.2" color="#25364a"></a-text>
 
   </a-scene>
 </body>
