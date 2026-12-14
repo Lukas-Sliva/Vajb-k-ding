@@ -29,29 +29,22 @@
     <a-plane rotation="-90 0 0" width="20" height="20" color="#83bd69"></a-plane>
 
     <a-entity id="herni-logika" tah-proti-hre></a-entity>
+    <a-entity ludo-deska></a-entity>
 
-    <a-box position="0 0.58 -0.5" width="0.58" height="0.035" depth="0.58" color="#cfaa70"></a-box>
-    <a-box position="0 0.602 -0.5" width="0.52" height="0.012" depth="0.52" color="#f0d99b"></a-box>
+    <a-sphere id="hrac-figurka-0" grabbable figurku-hry="strana: hrac; poradi: 0; postup: -1" position="-0.25 0.64 -0.52" radius="0.035" color="#287ac1"></a-sphere>
+    <a-sphere id="hrac-figurka-1" grabbable figurku-hry="strana: hrac; poradi: 1; postup: -1" position="-0.15 0.64 -0.52" radius="0.035" color="#287ac1"></a-sphere>
+    <a-sphere id="hrac-figurka-2" grabbable figurku-hry="strana: hrac; poradi: 2; postup: -1" position="-0.25 0.64 -0.42" radius="0.035" color="#287ac1"></a-sphere>
+    <a-sphere id="hrac-figurka-3" grabbable figurku-hry="strana: hrac; poradi: 3; postup: -1" position="-0.15 0.64 -0.42" radius="0.035" color="#287ac1"></a-sphere>
 
-    <a-box position="0 0.61 -0.32" width="0.1" height="0.014" depth="0.1" color="#287ac1"></a-box>
-    <a-box position="0.12 0.61 -0.32" width="0.1" height="0.014" depth="0.1" color="#f4d94e"></a-box>
-    <a-box position="0.18 0.61 -0.38" width="0.1" height="0.014" depth="0.1" color="#f4d94e"></a-box>
-    <a-box position="0.18 0.61 -0.46" width="0.1" height="0.014" depth="0.1" color="#f4d94e"></a-box>
-    <a-box position="0.18 0.61 -0.54" width="0.1" height="0.014" depth="0.1" color="#f4d94e"></a-box>
-    <a-box position="0.12 0.61 -0.62" width="0.1" height="0.014" depth="0.1" color="#f4d94e"></a-box>
-    <a-box position="0 0.61 -0.68" width="0.1" height="0.014" depth="0.1" color="#d94b45"></a-box>
-    <a-box position="-0.12 0.61 -0.68" width="0.1" height="0.014" depth="0.1" color="#f4d94e"></a-box>
-    <a-box position="-0.18 0.61 -0.62" width="0.1" height="0.014" depth="0.1" color="#f4d94e"></a-box>
-    <a-box position="-0.18 0.61 -0.54" width="0.1" height="0.014" depth="0.1" color="#f4d94e"></a-box>
-    <a-box position="-0.18 0.61 -0.46" width="0.1" height="0.014" depth="0.1" color="#f4d94e"></a-box>
-    <a-box position="-0.12 0.61 -0.38" width="0.1" height="0.014" depth="0.1" color="#f4d94e"></a-box>
+    <a-sphere id="hra-figurka-0" figurku-hry="strana: hra; poradi: 0; postup: -1" position="0.24 0.64 -1.13" radius="0.035" color="#d94b45"></a-sphere>
+    <a-sphere id="hra-figurka-1" figurku-hry="strana: hra; poradi: 1; postup: -1" position="0.34 0.64 -1.13" radius="0.035" color="#d94b45"></a-sphere>
+    <a-sphere id="hra-figurka-2" figurku-hry="strana: hra; poradi: 2; postup: -1" position="0.24 0.64 -1.03" radius="0.035" color="#d94b45"></a-sphere>
+    <a-sphere id="hra-figurka-3" figurku-hry="strana: hra; poradi: 3; postup: -1" position="0.34 0.64 -1.03" radius="0.035" color="#d94b45"></a-sphere>
 
-    <a-sphere id="figurku-hrac" grabbable figurku-hry="strana: hrac; index: 0" position="0 0.68 -0.32" radius="0.06" color="#287ac1"></a-sphere>
-    <a-sphere id="figurku-hra" figurku-hry="strana: hra; index: 6" position="0 0.68 -0.68" radius="0.06" color="#d94b45"></a-sphere>
-
-    <a-box id="kostka" tlacitko kostka-hod position="0.4 0.72 -0.38" width="0.15" height="0.15" depth="0.15" color="#fff4d6"></a-box>
-    <a-text skore-hodu value="Ty házíš | Skóre: 0" position="0.28 1.02 -0.38" align="center" width="2.2" color="#25364a"></a-text>
-    <a-text value="ČLOVĚČE, NEZLOB SE" position="0 1.05 -0.9" align="center" width="2.2" color="#25364a"></a-text>
+    <a-box id="kostka" tlacitko kostka-hod position="0.42 0.72 -0.3" width="0.15" height="0.15" depth="0.15" color="#fff4d6"></a-box>
+    <a-text skore-hodu value="Ty házíš | Skóre: 0" position="0.35 1.02 -0.3" align="center" width="2.4" color="#25364a"></a-text>
+    <a-text value="ČLOVĚČE, NEZLOB SE" position="0 1.02 -1.25" align="center" width="2.2" color="#25364a"></a-text>
+    <a-text value="Hoď kostkou a přesuň figurku na cílové políčko." position="0 0.93 -0.28" align="center" width="2.4" color="#25364a"></a-text>
 
   </a-scene>
 </body>
